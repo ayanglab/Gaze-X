@@ -19,7 +19,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/KennyLee123/GazeX.git
+git clone https://github.com/ayanglab/Gaze-X.git
 cd GazeX
 ```
 
